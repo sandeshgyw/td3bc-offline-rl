@@ -1,0 +1,4 @@
+algorithm,checkpoints,perfect_checkpoints,first_perfect_step,final_training_return
+Baseline TD3+BC,21,0,,182.0
+Shared lambda,21,11,60000.0,1000.0
+Independent lambda,21,6,100000.0,289.6

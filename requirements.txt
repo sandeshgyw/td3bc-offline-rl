@@ -1,0 +1,8 @@
+minari==0.5.4
+gymnasium==1.4.0
+mujoco==3.2.3
+torch==2.15.0
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2

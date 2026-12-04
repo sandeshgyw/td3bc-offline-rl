@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Duplicate submission packages
+*.zip
+td3bc_submission/
+
+# Reproduced evaluation output
+evaluation_results_reproduced.csv
+
+# Local environment secrets
+.env
+
+# Preliminary evaluation scripts and results
+evaluate_models.py
+evaluate_all_models.py
+evaluation_results.csv
+evaluation_results_all.csv

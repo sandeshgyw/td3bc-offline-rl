@@ -1,0 +1,5 @@
+algorithm,mean,std_population,min,max,episodes,completion_pct
+BC,132.18,25.476020097338598,99.0,246.0,100,0.0
+TD3+BC,172.18,33.91854360080928,127.0,341.0,100,0.0
+Shared-lambda TD3+BC,1000.0,0.0,1000.0,1000.0,100,100.0
+Independent-lambda TD3+BC,262.56,78.87716019228887,180.0,612.0,100,0.0

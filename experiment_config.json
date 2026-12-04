@@ -1,0 +1,58 @@
+{
+  "dataset": {
+    "id": "mujoco/invertedpendulum/medium-v0",
+    "environment": "InvertedPendulum-v5",
+    "episodes": 1040,
+    "transitions": 99075,
+    "observation_dim": 4,
+    "action_dim": 1,
+    "action_low": -3.0,
+    "action_high": 3.0,
+    "max_episode_steps": 1000,
+    "author": "Kallinteris Andreas",
+    "collection_algorithm": "SB3/SAC",
+    "collection_policy_training_steps": 10000,
+    "dataset_creation_minari_version": "0.5.2"
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 256,
+    "behavior_cloning": {
+      "epochs": 50,
+      "learning_rate": 0.001,
+      "evaluation_episodes": 10
+    },
+    "td3bc": {
+      "steps": 200000,
+      "learning_rate": 0.0003,
+      "eval_interval": 10000,
+      "discount": 0.99,
+      "tau": 0.005,
+      "policy_noise": 0.2,
+      "noise_clip": 0.5,
+      "policy_frequency": 2,
+      "alpha": 2.5,
+      "evaluation_episodes": 10
+    },
+    "independent_lambda": {
+      "bc_weight": 0.1
+    }
+  },
+  "evaluation": {
+    "episodes_per_model": 100,
+    "total_episodes": 400,
+    "first_seed": 1000,
+    "last_seed": 1099,
+    "checkpoint_selection": "final",
+    "max_episode_steps": 1000
+  },
+  "architecture": {
+    "actor_hidden_layers": [
+      256,
+      256
+    ],
+    "hidden_activation": "ReLU",
+    "actor_output_activation": "Tanh",
+    "max_action": 3.0
+  }
+}
